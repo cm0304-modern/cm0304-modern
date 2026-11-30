@@ -1,5 +1,17 @@
 # Changelog
 
+## 26.0.6
+
+**Fixed**
+
+- **Quit to the desktop around the German League Cup.** In some games the game quit to the desktop when you pressed Continue at the end of July or the start of August 2026 (the first season), when the German League Cup (Ligapokal) had to choose the stadium of a match. To find the stadiums of a nation the game uses a search that assumes the nations are stored in memory in a fixed order. Windows does not guarantee that order, so for some nations in some games the search found nothing, and the game took the nation's number for a stadium and crashed on the next step. Which nations were affected differs from game to game and from start to start. The search now looks at every entry and cannot miss. The Portuguese Super Cup and the French Cup use the same search.
+
+**Changed**
+
+- The version label is now 26.0.6. Besides `cm0304.exe`, nothing differs from 26.0.5: the database files, the player histories, the screens and the Contributors list are identical.
+
+**26.0.6 is a bug-fix update of 26.0.5.** Only `cm0304.exe` changes. **Saves made with 26.0.5 load in 26.0.6**; no new game is needed. Saves made with 26.0.4 keep the behaviour described for 26.0.5, saves made with 26.0.3 or older show wrong careers with the corrected history files (start a new game for those), and saves made with 25.x or earlier do not belong to the 2026/27 game. Not in this release: African competitions. Installer: `CM0304-Modern-26.0.6-Setup.exe`, 45,211,136 bytes, SHA-256 `B23B3E6A98213BFDD5D689BF20D35543D495A6C0358A59C8497EE53AB555A62D`.
+
 ## 26.0.5
 
 **Fixed**
