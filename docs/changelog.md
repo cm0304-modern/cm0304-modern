@@ -1,5 +1,20 @@
 # Changelog
 
+## 26.1.1
+
+**Fixed**
+
+- **Every player was born in the same town.** In a new game made with 26.1.0 the place of birth of every player was Ain El Beida in Algeria. The database build copied the birth place of one stock player to all 139,690 players. Players now have no place of birth set, as in 26.0.6 and before.
+- **Every player had squad number 7 and was not marked as declared for his nation.** The same copy gave all players the squad number 7 and cleared the flag that says a player has declared for his nation. The squad number is now not set (as in 26.0.6 and before; the game assigns numbers itself) and the flag is set again for every player, as in 26.0.6.
+
+**Changed**
+
+- The version label is now 26.1.1. Besides `cm0304.exe` (the label only) and `people_db.dat` (the three fields above), nothing differs from 26.1.0: the other database files, the career histories, the coefficient files, the screens and the Contributors list are identical.
+
+**26.1.1 is a bug-fix update of 26.1.0.** It is a complete installer: it works on a CM 03/04 4.1.5 game directly and on an installed 26.x version alike. The fix is in the database, so it appears in a **new game**; a save made with 26.1.0 keeps the data it was created with.
+
+**Verification status of this release.** Proven: the database build (190 FAIL-level gates, including a new check that every player carries the three values); the database differs from 26.1.0 in exactly 139,690 player records and exactly those three fields; the game programme differs from 26.1.0 in exactly the seven bytes of the version label; the installer test suite (90 of 90, including the upgrade from the published 26.1.0 installer and the uninstall back to the original game). Checked in the game (WSL / Wine, a new England game at 19 July 2026, nothing simulated, then saved and read): all 12,495 players have no place of birth set and all have the declared-for-nation flag; squad numbers are unset for 8,907 of them and the rest carry the numbers the game itself gave to the English clubs when the game was created. Not tested: how the game displays an unset place of birth, loading a 26.1.0 save with the 26.1.1 files, and that an existing save keeps its old values. Installer: `CM0304-Modern-26.1.1-Setup.exe`, 46,494,208 bytes, SHA-256 `FC0CBD57565023E1E7899F04A48C24AD0AC4AB95A497CE0C289FC60702374CC1`.
+
 ## 26.1.0
 
 **Fixed**

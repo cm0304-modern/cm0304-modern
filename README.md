@@ -4,14 +4,14 @@ A fan-made, unofficial update that brings **Championship Manager 03/04** (versio
 
 > **Unofficial.** This project is fan-made. It is not affiliated with, endorsed by, or connected to the original developers or publishers of Championship Manager. See [NOTICE.md](NOTICE.md).
 
-**Current version: 26.1.0** - the 2026/27 game. Download the installer from the [v26.1.0 release](../../releases/tag/v26.1.0). The 2025/26 game stays available as the 25.x line (newest: [25.1.2](../../releases/tag/v25.1.2)); see [which version do I need](docs/index.md#which-version-do-i-need-version-lines).
+**Current version: 26.1.1** - the 2026/27 game. Download the installer from the [v26.1.1 release](../../releases/tag/v26.1.1). The 2025/26 game stays available as the 25.x line (newest: [25.1.2](../../releases/tag/v25.1.2)); see [which version do I need](docs/index.md#which-version-do-i-need-version-lines).
 
 ## Two downloads: pick one line
 
 | | **Modern 26.x** (current) | **Era 4.x** |
 |---|---|---|
 | Game | The **2026/27** football world (Football Manager 27 data, 30 nations) | The **original 2003/04** database, unchanged |
-| Installer | `CM0304-Modern-<version>-Setup.exe`, [v26.1.0 release](../../releases/tag/v26.1.0) | `CM0304-<version>-Setup.exe`, [v4.2.0 release](../../releases/tag/v4.2.0) |
+| Installer | `CM0304-Modern-<version>-Setup.exe`, [v26.1.1 release](../../releases/tag/v26.1.1) | `CM0304-<version>-Setup.exe`, [v4.2.0 release](../../releases/tag/v4.2.0) |
 | Adds | Modern UEFA formats, new database, all exe improvements | Simulate button, proportional Positions pitch, attribute colours, faster 2D match engine, speed-up runtime |
 | Saves | Saves of 26.0.4 get the corrected player careers in place (tested on a game-start save) but keep their old national team managers; saves of 26.0.3 or older and of 25.x need a **new game** | Saves of the original game load; the save format is unchanged |
 
@@ -53,7 +53,7 @@ This project does **not** include the game. You need your own copy.
 
 ## Install (3 steps)
 
-1. Download `CM0304-Modern-26.1.0-Setup.exe` from the [v26.1.0 release](../../releases/tag/v26.1.0). (Optional: compare its SHA-256 with the one on the release page.)
+1. Download `CM0304-Modern-26.1.1-Setup.exe` from the [v26.1.1 release](../../releases/tag/v26.1.1). (Optional: compare its SHA-256 with the one on the release page.)
 2. Run it. It asks for administrator rights because the default game folder is under Program Files. Windows may show an "unknown publisher" (SmartScreen) warning, because the installer is not code-signed.
 3. Pick your game folder (the folder that contains `cm0304.exe`; common locations are detected). Setup checks the folder, backs up the original files, installs, and verifies every file.
 
@@ -69,21 +69,21 @@ Then **start a new game** (the new national team managers and the other data cha
 
 **Upgrading from 26.0.4:** run the new installer on the same game folder; it replaces `cm0304.exe`, the people and server database, the three player-history files and the community info screen. Saves made with 26.0.4 get the corrected player careers in place (tested on a game-start save); an existing 26.0.4 save keeps its old national team managers. The new national team managers and the other data changes appear only in a **new game**; starting one is recommended, not required.
 
-**Upgrading from 25.x:** run the new installer on the same game folder and **start a new game**. To keep a 25.x game as well, install 26.0.5 into a copy of your game folder. To go back to 25.x, run `Uninstall CM 03-04 26.1.0.exe` from the game folder first, then the 25.x installer.
+**Upgrading from 25.x:** run the new installer on the same game folder and **start a new game**. To keep a 25.x game as well, install 26.0.5 into a copy of your game folder. To go back to 25.x, run `Uninstall CM 03-04 26.1.1.exe` from the game folder first, then the 25.x installer.
 
 **Which version do I need?** 26.x is the 2026/27 game; 25.x is the 2025/26 game (discontinued). See [which version do I need](docs/index.md#which-version-do-i-need-version-lines).
 
 Silent install for advanced users:
 
 ```
-CM0304-Modern-26.1.0-Setup.exe /S /D=C:\Program Files (x86)\Eidos\CM 03-04
+CM0304-Modern-26.1.1-Setup.exe /S /D=C:\Program Files (x86)\Eidos\CM 03-04
 ```
 
 Add `/noupdatecheck` to leave the update notice off (see [the update notice](docs/update-notice.md)). (`/D=` must be the last parameter. Exit code 0 means success. The log is `%TEMP%\CM0304-Modern-Setup.log`.)
 
 ## Uninstall
 
-The installer copies the original files to `backup_pre_v25` inside your game folder. To go back, run `Uninstall CM 03-04 26.1.0.exe` from the game folder (or run the setup again with `/uninstall`). It verifies the backup, restores your files from before the update (your own exe included) byte for byte, and then removes the backup folder and the uninstaller itself. Your saves and other files are not touched. If an old backup exists from an earlier install, the installer archives it as `backup_pre_v25_old_<timestamp>` instead of blocking.
+The installer copies the original files to `backup_pre_v25` inside your game folder. To go back, run `Uninstall CM 03-04 26.1.1.exe` from the game folder (or run the setup again with `/uninstall`). It verifies the backup, restores your files from before the update (your own exe included) byte for byte, and then removes the backup folder and the uninstaller itself. Your saves and other files are not touched. If an old backup exists from an earlier install, the installer archives it as `backup_pre_v25_old_<timestamp>` instead of blocking.
 
 ## What the installer changes
 
