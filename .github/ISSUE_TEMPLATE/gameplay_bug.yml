@@ -9,6 +9,7 @@ body:
       label: Version
       description: Shown at the lower left of the game.
       options:
+        - 26.2.0
         - 26.1.2
         - 26.1.1
         - 26.1.0
