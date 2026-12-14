@@ -1,5 +1,20 @@
 # Changelog
 
+## 26.2.1
+
+**Fixed**
+
+- **A young player found at a youth tournament is now generated from scratch.** Until 26.2.0 the game built him on the playing data of a retired player (or, when no retired player was available, on a copy of another player's data): his position and most of his skills were that player's, which is why the boys found so far were strikers again and again. Now his position is drawn with the shares of real squads (about 12 % goalkeepers, 31 % defenders, 44 % midfielders and 14 % forwards, the shares of the game's own young players) and every skill is drawn to fit that position, his age (14 to 17) and his ability, so he looks like the young players already in the game. His birthday, nationality, potential, reputation and the rest are as in 26.2.0.
+
+**Changed**
+
+- The version label is now 26.2.1. Only `cm0304.exe` changes; the database files, the career histories, the coefficient files, the screens and the Contributors list are identical to 26.2.0 and 26.1.2.
+
+**26.2.1 is a bug-fix update of 26.2.0.** It is a complete installer: it works on a CM 03/04 4.1.5 game directly and on an installed 26.x version alike. The fix is in the game programme (`cm0304.exe`), not in the database; young players already found with 26.2.0 keep the position and skills they have (a saved game is not changed by an update).
+
+**Verification status of this release (read this).** Not run in the game: no game was started for this release, on Windows or under Wine (owner decision of 2026-12-14: no Wine test, static tests only), so the patched programme has not been seen executing inside the game. Proven without the game: the new generator is compiled from the same source for the host and run against an independent Rust reference on 120,000 requests, and on 40,000 more under each of five other compiler modes (one of them with undefined-behaviour checks on), byte for byte equal; a fake game that runs the shipping youth-factory code (1,504 checks, 1,485 in the production configuration, 0 failed) shows that 1,200 requests, each created on two worlds whose old record content differs, give the same 65 position and skill bytes (so nothing of a retired or donor record is left, and the bytes outside them are untouched), that a record which is not the one handed to the creator is never written, and that the youth pool invariant holds; against 17,661 real young players of the game's world the generated boys differ in class means by at most 0.44 of an attribute point and match the real position shares; the whole youth test suite (178 tests) passes; the game programme differs from 26.2.0 only inside the added youth section and in the seven version-label bytes.
+**Not tested:** the patched `cm0304.exe` running in the game (a youth tournament with the new code, the boy's player screen, saving and loading a game with a new boy), native Windows layout and speed, two human managers, other countries than England, long play, and whether other game screens read the boy's skills in a way that this does not cover. Installer: `CM0304-Modern-26.2.1-Setup.exe`, 46,526,976 bytes, SHA-256 `18A475ECD37FAECA7481551C21CFCEF6D8FA63B9C842264B8C46440C793C23BF`.
+
 ## 26.2.0
 
 **Added**
