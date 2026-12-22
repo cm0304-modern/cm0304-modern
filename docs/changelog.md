@@ -1,5 +1,28 @@
 # Changelog
 
+## 26.3.0
+
+**Fixed**
+
+- **International caps.** 70 players who showed 0 caps and 0 goals now have their Football Manager 27 values (for example Scott McTominay: 73 caps, 15 goals).
+
+**Added**
+
+- **Second nationality.** About 30,800 players and staff now have their second nationality from the Football Manager 27 database, shown on the profile's Information tab as **Other Nationalities** (for example Lamine Yamal: Moroccan; Harry Kane: Irish).
+- **Languages.** A person with a second nationality also speaks the languages of that nation (for example Lamine Yamal: Spanish, Arabic, French).
+
+**Changed**
+
+- **National teams.** A player with a second nationality and no senior caps can be picked by a human national team manager of either nation. A player with senior caps can only be picked by the first nation. The squads of computer-managed national teams are not changed.
+- **Work permits and foreign-player limits.** The game counts both nationalities, so a non-EU player whose second nationality is an EU one can be free of work permit and foreign-player limits. This changes which players many clubs can sign and register.
+- **Real Sociedad** can now sign a non-Basque Spaniard who has a second nationality.
+- The version label is now 26.3.0. `people_db.dat`, `server_db.dat` and `cm0304.exe` change; the other files are identical to 26.2.1.
+
+**26.3.0 adds second nationalities and the languages that come with them.** It is a complete installer: it works on a CM 03/04 4.1.5 game directly and on an installed 26.x version alike. The new data is in the database, so it appears in a **new game**; a saved game keeps the data it was created with.
+
+**Verification status of this release (read this).** Run in the game under Wine (not on Windows): a new England game with nothing simulated, in which four profiles were viewed (Lamine Yamal, Dejan Kulusevski, Harry Kane and Scott McTominay). Each showed the second nationality and the languages, and McTominay showed 73 caps and 15 goals. Proven without the game: the database build passes its 194 checks; the number of second nationalities equals the number computed again from the source database; every language of a second nation that the first does not have is present; apart from the second nationalities, their languages and the caps and goals of those 70 players, no data differs from the 26.2.1 database; the game programme differs from 26.2.1 only in the version label. The effects on national teams, work permits, foreign-player limits and Real Sociedad come from reading the game's code.
+**Not tested:** those effects in play (national team call-ups, work permits, squad registration, transfers), any simulation or full play-through, native Windows, and other screens than the profile. Installer: `CM0304-Modern-26.3.0-Setup.exe`, 46,693,376 bytes, SHA-256 `6E58BF082844ED27C0DAA721800B53F7429EFB9BF888412765ACD72736E27459`.
+
 ## 26.2.1
 
 **Fixed**

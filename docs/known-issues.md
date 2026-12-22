@@ -1,6 +1,6 @@
 # Known issues
 
-This is what we know is not right in 26.2.1. If you find something else, please [report it](report-a-bug.md). Issues of the 25.x line are listed at the end.
+This is what we know is not right in 26.3.0. If you find something else, please [report it](report-a-bug.md). Issues of the 25.x line are listed at the end.
 
 ## Nations
 
@@ -22,6 +22,7 @@ This is what we know is not right in 26.2.1. If you find something else, please 
 - **Squad numbers** are not set.
 - **Histories.** The competition histories of the 30 nations are updated to 2025/26 (see the changelog); the histories of other competitions are still the original ones from 2003.
 - **Player accuracy.** We do not claim that every player's details are correct.
+- **Second nationality (26.3.0).** A person has at most one second nationality, even where Football Manager 27 lists more. One with no matching nation in the game (for example Gibraltar, Monaco or Zanzibar) is left out. For players, Montenegro shows as Serbia and Montenegro, South Sudan as Sudan, Chinese Taipei as China PR and Bonaire as Netherlands Antilles. The effects on national team selection, work permits and foreign-player limits were not tested in play.
 
 ## Game engine limits
 
