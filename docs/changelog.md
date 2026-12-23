@@ -1,5 +1,30 @@
 # Changelog
 
+## 26.4.0
+
+**Added**
+
+- **Serbia and Montenegro are two nations.** The old "Serbia and Montenegro" is now Serbia, and Montenegro is a new nation with its own national team. Serbian and Montenegrin people and clubs are listed under their own nation.
+- **Playable leagues in Serbia and Montenegro.** The Serbian SuperLiga (14 clubs; after 26 rounds the top six and the bottom eight play on separately) with the Serbian Cup, and the Montenegrin First League (10 clubs, with relegation play-offs) with the Montenegrin Cup. The second divisions are not playable; their clubs are in the game.
+- **Romania is playable.** The SuperLiga (16 clubs; after 30 rounds the points are halved, the top six play each other twice more and the other ten once; relegation play-offs and a Conference League play-off) with the Cupa Romaniei. Liga II is not playable; its clubs are in the game.
+- **The 2026/27 clubs and squads** of the three nations from the Football Manager 27 database (about 1,370 more players and 700 more staff than in 26.3.0), with their 2025/26 finishing places, the 2026/27 European entrants and the past winners (Serbia and Romania from 2003/04, Montenegro from 2006/07).
+- **Kosovo** takes part in European football with a national team and its ten top-division clubs. Its league is not playable.
+- **Match officials** for Romania, Montenegro and Kosovo.
+
+**Changed**
+
+- **European Championship and World Cup qualifying** in Europe take all 54 nations. The UEFA club competitions admit Serbian and Kosovan clubs.
+- **Club names.** Clubs that carried another club's name or squad are separated: OFK Titograd (the former Mladost Podgorica), FK Mogren Budva and FK Zeleznicar Lajkovac keep their own names and past winners; FK Podgorica, FK Budva and FK Zeleznicar Pancevo are clubs of their own with their own squads. In Romania, FCSB, UTA Arad, FC Bacau and Universitatea Craiova carry their current names.
+- **Second nationality:** people with Montenegrin nationality now show Montenegro, not Serbia and Montenegro.
+- Players the database build generates to fill thin squads are drawn again, so some of their names and abilities differ from 26.3.0.
+- The version label is now 26.4.0. `cm0304.exe` and the database and history files in `data\db` change; the other files are identical to 26.3.0.
+
+**26.4.0 splits Serbia and Montenegro and makes Serbia, Montenegro and Romania playable.** It is a complete installer: it works on a CM 03/04 4.1.5 game directly and on an installed 26.x version alike. **A new game is needed; saves made with 26.3.0 or earlier are not supported.**
+
+**What was tested (read this).** All game tests ran under Wine, not on Windows. **This installer:** the automated installer checks passed (90 of 90, including the upgrade from 26.3.0 and the uninstall back to the original files). Installed under Wine, one game with Romania, Serbia and Montenegro loaded together was played from July 2026 into August 2027: the Romanian and Serbian splits, all three final tables and cups, the relegation, promotion and Conference League play-offs, the line-ups of the second season, the European places of the three nations, and save, restart and load (during the split and in the second season). **European qualifying with 54 nations, on an earlier build of this version:** the Euro 2028 qualifying was drawn and played to the end, and the World Cup 2030 qualifying was drawn.
+
+**Not tested:** native Windows; the World Cup qualifying matches with 54 nations; a second season end with this installer (the 12-club Serbian season was played to the end only on an earlier build); the leagues of other nations in this version. Installer: `CM0304-Modern-26.4.0-Setup.exe`, 46,870,528 bytes, SHA-256 `D94AC36F3A7EBB49FCA3273B5196258F699DE0B5CD4E68D80D65D1CB17083CBF`.
+
 ## 26.3.0
 
 **Fixed**

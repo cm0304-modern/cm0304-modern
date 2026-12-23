@@ -26,7 +26,7 @@ No. The installers of **26.0.2 and 4.2.0 and later** refuse the other line's fol
 Yes: install 26.0.0 into a copy of your game folder (the installer works on any folder that contains `cm0304.exe`). The two games keep their settings separately; saves of one line do not load in the other. Do not install both into the same folder: the second installer would replace the first.
 
 ## How do I go back to 25.x?
-Run `Uninstall CM 03-04 26.3.0.exe` from your game folder first (it restores your original files), then run the 25.x installer from the [Releases page](https://github.com/cm0304-modern/cm0304-modern/releases). Your 25.x saves are still in `user data\games`.
+Run `Uninstall CM 03-04 26.4.0.exe` from your game folder first (it restores your original files), then run the 25.x installer from the [Releases page](https://github.com/cm0304-modern/cm0304-modern/releases). Your 25.x saves are still in `user data\games`.
 
 ## Are Russia and Israel in the game?
 Yes, in 26.0.0: Russia (Premier League 16 clubs, FNL 18) and Israel (Premier League 14, Liga Leumit 16) can be ticked on the new-game screen. Israel's clubs play in the European competitions; Russia sends nobody. See [nations](nations.md).
@@ -38,7 +38,7 @@ The Football Manager 27 database does not hold attributes for many young, low-pr
 No. The economy (wages and prize money) is the same model as in 25.x; reworking it is a later project. The European prize money follows the UEFA distribution scaled as in 25.1.x.
 
 ## How long does a new game take to create?
-With many nations ticked it takes several minutes: about 10 to 12 minutes with all 30 nations on our test machine.
+With many nations ticked it takes several minutes: about 10 to 12 minutes with 30 nations on our test machine.
 
 ## In 25.1.0 I got the same prize-money message many times for one match. Is that fixed?
 Yes, in 25.1.1. In 25.1.0 the league-phase prize money of the Champions League, Europa League and Conference League was paid again every time the League Table tab of the live match screen refreshed, so one match could fill the inbox with the same "given $2,500,000" message and pay every club of the night many times over. Since 25.1.1 it is paid once per match, when the match is decided (the amounts are unchanged). Money that a save already received stays in that save; it cannot be repaired. If you stay on 25.1.0 for now, do not open the League Table tab during a live European league-phase match (matches you do not watch, or watch with that tab closed, were always paid correctly).
@@ -84,7 +84,7 @@ Our modified `cm0304.exe` replaces yours, so other exe mods and cracks are **not
 Not in 26.0.0: it is the 2026/27 game, so saves made with 25.x or earlier versions, and saves from the original game, do not load in it. Start a new game. Your old saves stay in the folder (`user data\games`); keep them if you plan to go back to 25.x. Inside the 25.x line, saves of 25.1.0 load in 25.1.1 and 25.1.2.
 
 ## Is it safe? Can I go back?
-The installer backs up the files it replaces or removes (your exe included) to `backup_pre_v25` in your game folder, verifies the result, and rolls back automatically if something fails. `Uninstall CM 03-04 26.3.0.exe` (or the setup with `/uninstall`) restores your originals, then removes the backup folder and itself. Reinstalling afterwards works. Saves and other files are not touched. To go from 26.0.0 to 25.x, run the 26.0.0 uninstaller first and then the 25.x installer from the [Releases page](https://github.com/cm0304-modern/cm0304-modern/releases) (see "How do I go back to 25.x?"). Inside the 25.x line, to go from 25.1.1 back to 25.1.0, run the 25.1.0 installer on the same game folder: it puts the 25.1.0 exe and helper back and leaves the data as it is.
+The installer backs up the files it replaces or removes (your exe included) to `backup_pre_v25` in your game folder, verifies the result, and rolls back automatically if something fails. `Uninstall CM 03-04 26.4.0.exe` (or the setup with `/uninstall`) restores your originals, then removes the backup folder and itself. Reinstalling afterwards works. Saves and other files are not touched. To go from 26.0.0 to 25.x, run the 26.0.0 uninstaller first and then the 25.x installer from the [Releases page](https://github.com/cm0304-modern/cm0304-modern/releases) (see "How do I go back to 25.x?"). Inside the 25.x line, to go from 25.1.1 back to 25.1.0, run the 25.1.0 installer on the same game folder: it puts the 25.1.0 exe and helper back and leaves the data as it is.
 
 ## Why does Windows warn me about the installer?
 The installer is not code-signed, so SmartScreen may show an "unknown publisher" warning. You can compare the file's SHA-256 with the one on the release page.
@@ -93,13 +93,13 @@ The installer is not code-signed, so SmartScreen may show an "unknown publisher"
 The folder that contains `cm0304.exe`. A common location is `C:\Program Files (x86)\Eidos\CM 03-04`. The installer checks common places and lets you browse.
 
 ## Which nations are playable?
-In 26.0.0, 30 nations have real 2026/27 divisions and cups: the 28 nations of the 25.x line plus Russia and Israel. Serbia and Montenegro, Australia, Japan, Mexico, Colombia, Indonesia, South Korea, Hong Kong, South Africa, India, China PR and Singapore are not selectable. See [nations](nations.md). (In 25.x, 28 nations are playable and Russia and Israel are hidden too.)
+In 26.4.0, 33 nations have real 2026/27 divisions and cups: the 28 nations of the 25.x line plus Russia, Israel, Serbia, Montenegro and Romania (for the last three the top division and the cup). Kosovo, Australia, Japan, Mexico, Colombia, Indonesia, South Korea, Hong Kong, South Africa, India, China PR and Singapore are not selectable. See [nations](nations.md). (In 25.x, 28 nations are playable and Russia and Israel are hidden too.)
 
 ## Why are some nations missing from the new-game screen?
 They are hidden on purpose. Their clubs still exist in the world as foreign clubs with rosters from the older Football Manager 26 data, but their leagues have not been updated.
 
 ## Are the players accurate?
-In 26.0.0 the players of the 30 nations come from Football Manager 27 data (the other nations from Football Manager 26 data), but we do not claim every player is accurate. Some clubs have no matching squad in the source data and use generated squads instead, and lower-division clubs without a page in the new database keep the facts of the older one. See [known issues](known-issues.md).
+The players of the 33 playable nations come from Football Manager 27 data (the other nations from Football Manager 26 data), but we do not claim every player is accurate. Some clubs have no matching squad in the source data and use generated squads instead, and lower-division clubs without a page in the new database keep the facts of the older one. See [known issues](known-issues.md).
 
 ## Why do some clubs have no manager or an odd squad?
 Some clubs have no counterpart in the source data. See [known issues](known-issues.md).
