@@ -1,6 +1,6 @@
 # Known issues
 
-This is what we know is not right in 26.4.0. If you find something else, please [report it](report-a-bug.md). Issues of the 25.x line are listed at the end.
+This is what we know is not right in 26.4.1. If you find something else, please [report it](report-a-bug.md). Issues of the 25.x line are listed at the end.
 
 ## Nations
 
@@ -55,7 +55,7 @@ This is what we know is not right in 26.4.0. If you find something else, please 
 
 - Only CM 03/04 updated to version 4.1.5 is supported. The installer replaces `cm0304.exe`, so exe-level mods and cracks you use are replaced (your own exe is backed up and restored by the uninstaller).
 - The installer cannot be tested against every game variant or language version. An unusual exe length or database header only gives a warning during install.
-- **Saves.** Saves made with 26.3.0 or earlier are not supported in 26.4.0, and saves from 25.x and from the original game do not work. Start a new game.
+- **Saves.** Saves made with 26.3.0 or earlier are not supported in 26.4.x, and saves from 25.x and from the original game do not work: start a new game. A game saved with 26.4.0 loads in 26.4.1, but most of the new data of 26.4.1 appears only in a new game.
 - **Settings.** 26.0.0 keeps its settings under its own name, so options from your other CM 03/04 games do not carry over and the game starts in full screen: untick **Full Screen** under Preferences > Display Settings, or start `cm0304.exe` with `-windowed`. In the other interface languages two game texts (the welcome line and the server name) are shown in English.
 - The commentary match view follows the same speed setting as the 2D view, so a fast setting also speeds up the commentary.
 - The installer is not code-signed, so Windows SmartScreen shows an "unknown publisher" warning.

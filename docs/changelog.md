@@ -1,5 +1,35 @@
 # Changelog
 
+## 26.4.1
+
+**Fixed**
+
+- **European squads no longer become ineligible (`Ine`) in the middle of a season** (GitHub #30 and #33). The game could remove every European squad registration during a season; only the clubs that had to qualify got theirs back. The cause was our own earlier change to squad registration. In a saved game the fix stops further registration losses.
+
+**Added**
+
+- **Free agents.** Players without a club in the Football Manager 27 data are now in the database (95,083 of them). The better-known ones (current ability 100 or more, potential 130 or more, or world reputation 60 or more: 2,707 players, among them Jadon Sancho, Mauro Icardi, Paul Pogba, Anthony Martial and Wilfried Zaha) are in every new game, whichever nations you pick. The others appear only as far as the game's usual rule keeps them.
+- **Many more career histories.** About 200,000 players have one (about 115,000 in 26.4.0). The new rows are Football Manager 27's. Careers that were already there stay, except that the order of two clubs within one season can differ. Staff have none.
+- **Favoured and disliked clubs and people** of players and staff, from Football Manager 27 (about 136,000 entries on about 61,000 people).
+
+**Changed**
+
+- **Player reputations** are Football Manager 27's; where it holds none, the previous value stays.
+- **Join dates** are Football Manager 27's for about 137,000 of the 141,000 players at clubs.
+- **Contract start dates** ("Started") are Football Manager 27's signing dates for signings up to 20 May 2026, about 98,000 of the 141,000 players at clubs. The game cannot show a later one. Before, the game made many of these dates up.
+- **Hidden attributes** (Consistency, Dirtiness, Important Matches, Injury Proneness, Versatility) are Football Manager 27's; where it holds none the database leaves the value blank and the game picks one itself in a new game. Many personalities come from Football Manager 27 too.
+- **Club balances** are Football Manager 27's: many clubs have far more money than before, some have less. The bank loans carried over from the 2003 database are removed. No wages were taken from Football Manager 27: wages and prices are as before.
+- When a new game asks your club to register its European squad for the qualifying rounds, the list is already filled in and you can change it.
+- The version label is now 26.4.1. `cm0304.exe`, `people_db.dat`, `server_db.dat` and the three history files in `data\db` change and are larger; the other files are identical to 26.4.0.
+
+**26.4.1 fixes European squads becoming ineligible mid-season, adds free agents and takes much more from Football Manager 27: reputations, join dates, contract dates, careers, hidden attributes, favoured and disliked clubs and people, and club balances.** It is a complete installer: it works on a CM 03/04 4.1.5 game directly and on an installed 26.x version alike.
+
+**What needs a new game:** free agents, reputations, join dates, contract start dates, hidden attributes, favoured and disliked clubs and people, club balances and the removal of the old loans. A game saved with 26.4.0 does not get them; in such a save the registration fix stops further losses. Career histories are read from the history files whenever a game is loaded, so a saved game is expected to show the new careers of players it already had (worked out from the game's code, not checked on screen).
+
+**What was tested (read this).** All game tests ran under Wine, not on Windows. **This installer:** the automated installer checks passed (90 of 90, including the upgrade from 26.4.0 and the uninstall back to the original files). In a new game with England and France, managing Brighton, Mitoma's contract showed `Started 20.10.2023` and Haaland's `17.1.2025`; the message to register European players came with the list already filled in, the list was submitted and the game played on to 23 July with no error message; the game was saved, quit, started again, loaded and played on to 29 July. **With the previous build of this installer** (same game programme and history files; only the contract start dates in the database differ): Sancho, Icardi, Zaha, Pogba and Martial had no club on the first day; one player's history and the Brighton finance screen (balance €141M, no loans) were looked at; a copy of a game saved with 26.4.0 loaded and played on for one day; and all 22,919 players in a saved new game had all five hidden attributes between 1 and 20, also where the database leaves them blank. Swapping a player in the registration list was tried with the same game programme on an earlier database.
+
+**Not tested:** native Windows; more than ten days of play, so no matches of your own club, no season end and no second season; favourites and disliked entries beyond the two players looked at. Installer: `CM0304-Modern-26.4.1-Setup.exe`, 57,187,328 bytes, SHA-256 `6E4697F404FF22A374F096C0E0C247D31D84C331A8EC01E2C917472130D8389C`.
+
 ## 26.4.0
 
 **Added**
