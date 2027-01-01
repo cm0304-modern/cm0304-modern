@@ -1,6 +1,32 @@
 {
   "messages": [
-    "A big welcome and thank you to our backers, Mansiz88 and Rob Bufford",
-    "Enjoying the update? Support it with the Buy Me a Coffee button, bottom left"
+    {
+      "en": "A big welcome and thank you to our backers, Mansiz88 and Rob Bufford",
+      "de": "Ein herzliches Willkommen und Dankeschön an unsere Unterstützer Mansiz88 und Rob Bufford",
+      "fr": "Bienvenue et un grand merci à nos contributeurs, Mansiz88 et Rob Bufford",
+      "it": "Un caloroso benvenuto e grazie ai nostri sostenitori, Mansiz88 e Rob Bufford",
+      "es": "Una gran bienvenida y gracias a nuestros mecenas, Mansiz88 y Rob Bufford",
+      "pt": "Boas-vindas e muito obrigado aos nossos apoiantes, Mansiz88 e Rob Bufford",
+      "nl": "Een hartelijk welkom en dank aan onze supporters, Mansiz88 en Rob Bufford",
+      "da": "Velkommen og stor tak til vores støtter, Mansiz88 og Rob Bufford",
+      "sv": "Varmt välkomna och stort tack till våra stödjare, Mansiz88 och Rob Bufford",
+      "no": "Hjertelig velkommen og tusen takk til støttespillerne våre, Mansiz88 og Rob Bufford",
+      "pl": "Serdecznie witamy i dziękujemy naszym darczyńcom: Mansiz88 i Rob Bufford",
+      "ja": "支援者の Mansiz88 さんと Rob Bufford さん、ようこそ。ご支援ありがとうございます"
+    },
+    {
+      "en": "Enjoying the update? Support it with the Buy Me a Coffee button, bottom left",
+      "de": "Gefällt dir das Update? Unterstütze es über den Button Buy Me a Coffee unten links",
+      "fr": "La mise à jour vous plaît ? Soutenez-la avec le bouton Buy Me a Coffee, en bas à gauche",
+      "it": "Ti piace l'aggiornamento? Sostienilo con il pulsante Buy Me a Coffee, in basso a sinistra",
+      "es": "¿Te gusta la actualización? Apóyala con el botón Buy Me a Coffee, abajo a la izquierda",
+      "pt": "Está a gostar da atualização? Apoie-a com o botão Buy Me a Coffee, em baixo à esquerda",
+      "nl": "Bevalt de update? Steun hem met de knop Buy Me a Coffee, linksonder",
+      "da": "Er du glad for opdateringen? Støt den med knappen Buy Me a Coffee nederst til venstre",
+      "sv": "Gillar du uppdateringen? Stöd den med knappen Buy Me a Coffee längst ner till vänster",
+      "no": "Liker du oppdateringen? Støtt den med Buy Me a Coffee-knappen nederst til venstre",
+      "pl": "Podoba ci się aktualizacja? Wesprzyj ją przyciskiem Buy Me a Coffee w lewym dolnym rogu",
+      "ja": "アップデートを気に入っていただけたら、左下の Buy Me a Coffee ボタンから応援してください"
+    }
   ]
 }
