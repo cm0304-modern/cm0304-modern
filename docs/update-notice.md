@@ -1,6 +1,6 @@
 # The update notice
 
-Since version 25.0.2 the game can tell you when a newer version of CM 03/04 Modern is available. This page explains exactly what it does, and how to turn it off.
+Since version 25.0.2 the game can tell you when a newer version of CM 03/04 Modern is available. This page explains exactly what it does. Since 26.5.1 it cannot be turned off.
 
 ## What it is
 
@@ -13,34 +13,29 @@ Only versions of your own line: a 25.x game is told about newer 25.x versions, a
 ## Exactly what it does
 
 - It runs **at most once a day**. Starting the game again the same day does nothing.
-- It makes **one request** to the GitHub releases page of this project (`cm0304-modern/cm0304-modern`). That is all it talks to.
+- It contacts GitHub: **one request** to the releases page of this project (`cm0304-modern/cm0304-modern`). That is all it talks to.
 - It sends **nothing about you or your game**: no name, no save, no list of files, no settings. Like any web request, GitHub sees your internet address; the helper adds nothing else.
 - It **never downloads, installs or changes anything** by itself. It only offers to open the download page in your browser, and only if you click Yes.
 - If you are offline, or anything goes wrong, it stays silent and the game starts as usual.
-- It keeps a small settings file (when it last checked, which version you asked not to be reminded about) in `%LOCALAPPDATA%\CM0304Modern`. The uninstaller removes it.
+- It keeps a small settings file (when it last checked and the newest version it saw) in `%LOCALAPPDATA%\CM0304Modern`. The uninstaller removes it.
 
 ## What it looks like
 
-A small window titled "CM 03/04 Modern update" appears over the game a few seconds after it starts. It says that a newer version is available and asks whether to open the download page. You can answer Yes (opens the page in your browser), No (ask again another day), or "Don't remind me about this version". The game keeps running while the window is open.
+A small window titled "CM 03/04 Modern update" appears over the game a few seconds after it starts. It says that a newer version is available and asks whether to open the download page. You can answer Yes (opens the page in your browser) or No (ask again another day). The game keeps running while the window is open.
 
-## Turning it off
+## It cannot be turned off
 
-Any one of these is enough:
+Since 26.5.1 there is no switch for the update notice: once a day, when you start the game, it contacts GitHub. Many players stayed on an old version without knowing it and reported errors that were already fixed.
 
-1. **In the installer:** untick "Check for updates when the game starts".
-2. **Silent install:** add `/noupdatecheck`, for example `CM0304-Modern-26.5.0-Setup.exe /S /noupdatecheck /D=...`.
-3. **Later, with a file:** create an empty file named `update-check.disabled` in the game folder (next to `cm0304.exe`). Delete the file to turn the notice back on.
-4. **With an environment variable:** set `CM0304_NO_UPDATE_CHECK=1` in Windows.
-
-You can also simply delete `CM0304-UpdateCheck.exe`. The game works without it.
+If you had switched it off in an earlier version, or had told it not to remind you about a version, installing 26.5.1 or later switches it on again. The old ways (the box in the installer, the file `update-check.disabled`, the setting `CM0304_NO_UPDATE_CHECK`) no longer have any effect. The installer still accepts `/noupdatecheck` (`CM0304-Modern-26.5.1-Setup.exe /S /noupdatecheck /D=...`), so old scripts keep working, but ignores it.
 
 ## The Start Menu news is separate
 
-Since 26.5.0 the game itself also downloads one small file (`ticker.json`) from this project's public GitHub page at each start, to show news in the Start Menu ticker. It is not part of the update notice, and the steps above do not turn it off: there is no switch for it. Without a connection you see the welcome line as before.
+Since 26.5.0 the game itself also downloads one small file (`ticker.json`) from this project's public GitHub page at each start, to show news in the Start Menu ticker. It is not part of the update notice. There is no switch for it either. Without a connection you see the welcome line as before.
 
 ## Antivirus and SmartScreen
 
-The helper is not code-signed, so antivirus software or Windows SmartScreen may warn about it. That is expected for a small unsigned program. If you prefer, switch it off as above or delete it.
+The helper is not code-signed, so antivirus software or Windows SmartScreen may warn about it. That is expected for a small unsigned program. If your antivirus removes it, the game still works, but you are not told about new versions; running the installer again puts it back.
 
 ## Only with the 4.x, 25.x and 26.x game program
 

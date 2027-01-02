@@ -1,5 +1,23 @@
 # Changelog
 
+## 26.5.1
+
+**Fixed**
+
+- **Work permits.** A player whose second or further nationality is English, Scottish, Welsh, Northern Irish or Irish no longer needs a work permit at clubs of those five countries. Before, only the first nationality counted: Alex Iwobi (Nigerian and English) needed a permit at Fulham. This also covers a nationality the game itself gives a player after years in the country. About 700 players at those clubs are affected in a new game. All other non-EU players still need a permit.
+- **17 missing players.** 17 players of 26.4.1 were missing in 26.5.0. They are back, as free agents. This needs a new game.
+
+**Changed**
+
+- **The update notice can no longer be turned off.** At most once a day, when you start the game, a small helper asks GitHub whether a newer version is out, and shows a window only if there is one. It sends nothing about you and downloads nothing. Many players stayed on an old version without knowing it and reported errors that were already fixed. If you had turned the notice off, or had told it to skip a version, this version turns it on again. The installer still accepts `/noupdatecheck`, but ignores it.
+- The version label is now 26.5.1. `cm0304.exe`, `CM0304-UpdateCheck.exe`, `people_db.dat`, `server_db.dat` and the three career history files in `data\db` change; the other files are identical to 26.5.0.
+
+**26.5.1 is a small update of 26.5.0. Your 26.5.0 saves load; you do not need a new game.** Only the 17 players who are back need one. Saves made with 26.4.1 or earlier are not supported. It is a complete installer: it works on a CM 03/04 4.1.5 game directly and on an installed 26.x version alike.
+
+**What was tested.** The automated installer checks passed (91 of 91, including the upgrade from 26.5.0 and the uninstall back to the original files). Under Wine, with this installer: a new game with England only (Fulham, 19 July 2026), in which Alex Iwobi has no Work Permit line, Moises Caicedo (Ecuadorian only) still has it, and a contract could be offered to the free agent Ovie Ejaria (Nigerian and English) with no permit mentioned. A game saved with 26.5.0 (all 33 nations) loaded, and one player's career was shown correctly in it. The work permit rule was also run outside the game over all combinations of nationalities.
+
+**Not tested:** playing on with this version, neither a new game nor the loaded one; the moment a saved player loses the old Work Permit line; the 17 players on screen; a new game with all nations; the update notice window of this version on Windows. The full season we played was on 26.5.0. Installer: `CM0304-Modern-26.5.1-Setup.exe`, 118,298,112 bytes, SHA-256 `62766065FBE094EEB4B0DBF40CDD037623CF7EEE26D83CBE07A7A87BB38B73C4`.
+
 ## 26.5.0
 
 **Fixed**

@@ -1,8 +1,8 @@
 # Known issues
 
-This is what we know is not right in 26.5.0. If you find something else, please [report it](report-a-bug.md). Issues of the 25.x line are listed at the end.
+This is what we know is not right in 26.5.1. If you find something else, please [report it](report-a-bug.md). Issues of the 25.x line are listed at the end.
 
-## Speed and size (26.5.0)
+## Speed and size (26.5.0 and 26.5.1)
 
 - **The game is slower than 26.4.1, and you will notice.** The database is far bigger. With all 33 nations and a Large database our test machine needed about 17 minutes to create the game and about nine and a half hours for one season on holiday; the transfer windows are the slowest part. A save took 257 MB at the start and 425 MB after one season. Ticking fewer nations means less to process; we have not measured how much that saves.
 - **The faster player search** can now and then make a computer club choose another loan player, or the manager speculation news name another man, than the slower search would have.
@@ -39,13 +39,13 @@ This is what we know is not right in 26.5.0. If you find something else, please 
 - **Squad numbers** come from Football Manager 27. Where two players of a club have the same number, only one of them keeps it.
 - **Histories.** Past winners come from Football Manager 27 and, for some competitions, from public sources. A latest edition without a known winner or runner-up is left out, and a place can be empty when the club is not in the game.
 - **Player accuracy.** We do not claim that every player's details are correct.
-- **Other nationalities.** The effects on national team selection, work permits and foreign-player limits were not tested in play.
+- **Other nationalities.** The effects on national team selection and foreign-player limits were not tested in play. In 26.5.0 a second nationality did not free a player from a UK or Irish work permit; 26.5.1 fixes that (in a game saved with 26.5.0, a player who already shows the Work Permit line keeps it until the game next handles a contract or transfer of that player).
 
 ## Game engine limits
 
 - Some divisions keep their original size because the old game cannot handle another size without breaking its cups. Belgium, for example, keeps 18 clubs in each of its top two divisions, and the sizes of some other divisions (for example in Finland, Croatia, the Czech Republic and Holland) differ from the real ones.
 - Lower divisions in several nations cannot be inspected while the game runs, so their fixture dates were not checked as closely as the top divisions.
-- Second and later rollovers (more than two simulated seasons) have been tested for fewer nations than the first rollover, and not in 26.5.0.
+- Second and later rollovers (more than two simulated seasons) have been tested for fewer nations than the first rollover, and not in 26.5.0 or 26.5.1.
 - The game shows at most two hosts for a tournament: Euro 2028 shows England and the Republic of Ireland, World Cup 2030 shows Morocco and Spain.
 - Creating a new game with many nations takes a while: about 17 minutes with all 33 nations and a Large database on our test machine.
 
@@ -63,11 +63,11 @@ This is what we know is not right in 26.5.0. If you find something else, please 
 
 - Only CM 03/04 updated to version 4.1.5 is supported. The installer replaces `cm0304.exe`, so exe-level mods and cracks you use are replaced (your own exe is backed up and restored by the uninstaller).
 - The installer cannot be tested against every game variant or language version. An unusual exe length or database header only gives a warning during install.
-- **Saves.** 26.5.0 needs a new game: saves made with 26.4.1 or earlier are not supported, and saves from 25.x and from the original game do not work.
+- **Saves.** Saves made with 26.5.0 load in 26.5.1. Saves made with 26.4.1 or earlier are not supported, and saves from 25.x and from the original game do not work.
 - **Settings.** 26.0.0 keeps its settings under its own name, so options from your other CM 03/04 games do not carry over and the game starts in full screen: untick **Full Screen** under Preferences > Display Settings, or start `cm0304.exe` with `-windowed`. In the other interface languages two game texts (the welcome line and the server name) are shown in English.
 - The commentary match view follows the same speed setting as the 2D view, so a fast setting also speeds up the commentary.
 - The installer is not code-signed, so Windows SmartScreen shows an "unknown publisher" warning.
-- **Update helper.** The game exe starts a small helper, `CM0304-UpdateCheck.exe`, when the game starts (an unsigned program, so antivirus or SmartScreen may warn about it). It only checks for a newer version of your own version line, see [the update notice](update-notice.md). You can switch it off, or simply delete it: the game works without it.
+- **Update helper.** The game exe starts a small helper, `CM0304-UpdateCheck.exe`, when the game starts (an unsigned program, so antivirus or SmartScreen may warn about it). It only checks for a newer version of your own version line, see [the update notice](update-notice.md). Since 26.5.1 it cannot be switched off. If your antivirus removes it, the game still works, but you are not told about new versions.
 - Only Windows 10 and 11 are considered.
 - The speed-up settings are read from `cm_proxy.cfg` (environment variables do not reach the game, which runs with administrator rights).
 
