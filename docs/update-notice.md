@@ -28,11 +28,15 @@ A small window titled "CM 03/04 Modern update" appears over the game a few secon
 Any one of these is enough:
 
 1. **In the installer:** untick "Check for updates when the game starts".
-2. **Silent install:** add `/noupdatecheck`, for example `CM0304-Modern-26.4.1-Setup.exe /S /noupdatecheck /D=...`.
+2. **Silent install:** add `/noupdatecheck`, for example `CM0304-Modern-26.5.0-Setup.exe /S /noupdatecheck /D=...`.
 3. **Later, with a file:** create an empty file named `update-check.disabled` in the game folder (next to `cm0304.exe`). Delete the file to turn the notice back on.
 4. **With an environment variable:** set `CM0304_NO_UPDATE_CHECK=1` in Windows.
 
 You can also simply delete `CM0304-UpdateCheck.exe`. The game works without it.
+
+## The Start Menu news is separate
+
+Since 26.5.0 the game itself also downloads one small file (`ticker.json`) from this project's public GitHub page at each start, to show news in the Start Menu ticker. It is not part of the update notice, and the steps above do not turn it off: there is no switch for it. Without a connection you see the welcome line as before.
 
 ## Antivirus and SmartScreen
 

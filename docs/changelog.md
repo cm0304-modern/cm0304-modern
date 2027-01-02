@@ -1,5 +1,48 @@
 # Changelog
 
+## 26.5.0
+
+**Fixed**
+
+- **Select All.** Creating a game with every nation ticked crashed when we tried it in 26.4.1. It now works.
+- **Argentina.** Relegation now hits the bottom of the 30-club league, by the game's own rule: on points averages the last two go down and the two above them go to a play-off. (In real life two clubs go down and there is no play-off.)
+- **Games without Romania.** In test builds of this version, creating a game with Romania unticked could crash. That is fixed.
+- **Clubs outside your leagues.** In test builds of this version, a click on a club from a league you had not ticked did nothing. The club's page opens again.
+- **Goalkeepers.** In test builds of this version, the squad list read "GK C" for a goalkeeper. It reads "GK" again.
+- **European cups.** In test builds of this version, the headers of the Champions League, Europa League and Conference League had the wrong colours. They are dark blue, orange and green again.
+- **Italy's Serie C and Brazil's Série B.** Last season's places are saved correctly.
+- **European places.** Sweden's cup winner gets its place, and Spain and France keep their Conference League play-off club in the second season.
+- **Club money.** In a new game, the game used to cut or replace the money of rich clubs: Manchester City started with £23 million instead of about £470 million. Rich clubs now start with their Football Manager 27 balance, give or take 10 %, rarely up to about 20 %.
+- **Montenegro.** In test builds of this version, Montenegro was left out of European qualifying, and Great Britain and Crimea took part. Montenegro is back in, and those two are out.
+- **Norway, Iceland and Liechtenstein.** In test builds of this version, their players counted as non-EU for work permits and foreign-player limits. They count as EU players, as the EEA rules have it. This needs a new game.
+- **Last season's places after play-offs.** Clubs that had been in play-offs could be saved with a wrong place, for example in Spain's Second Division B. The final league table now counts.
+- **Africa Cup of Nations 2025.** Senegal is listed as champion.
+
+**Added**
+
+- **Players and staff.** About 355,000 players (236,000 in 26.4.1) and about 155,000 staff and referees (97,000), at about 17,000 clubs, from Football Manager 27.
+- **Fuller profiles.** Place of birth, squad numbers, spoken languages with their level, and more than one other nationality where Football Manager 27 has them.
+- **Careers.** About 320,000 players have a career history (200,000 in 26.4.1).
+- **Past winners.** About 72,000 entries in about 3,700 competitions (17,000 in 590).
+- **Day one.** About 1,500 players start the game injured and about 9,000 are on loan.
+- **Agreed transfers.** 72 players who have already agreed a move are set to join their new club on the real day.
+- **Start Menu news.** The Start Menu ticker now shows news from the project: at each start the game downloads a small file (`ticker.json`) from the project's public GitHub page. Without a connection you see the welcome line as before. There is no switch to turn this off.
+
+**Changed**
+
+- **Clubs, squads and stadiums outside the playable nations** now come from Football Manager 27 too.
+- **Position ratings** are exactly those of Football Manager 27.
+- **Sportsmanship and temperament.** In a new game, the game used to shift these two values by the region a person comes from. New games now keep Football Manager 27's values for about 96 % of players; the rest are a point or two off.
+- **Very old and very young people** keep their real birth dates.
+- **The player search of computer clubs is faster.** It cut the processor time of two test weeks by 27 %, compared with the same build without it.
+- The version label is now 26.5.0. `cm0304.exe` and all database, history and coefficient files in `data\db` change; the other files are identical to 26.4.1.
+
+**26.5.0 replaces the whole database with a far bigger one from Football Manager 27. It needs a new game.** It is a complete installer: it works on a CM 03/04 4.1.5 game directly and on an installed 26.x version alike.
+
+**What was tested.** The game tests below ran under Wine. On real Windows, we checked that the Start Menu news downloads and scrolls. **This installer:** the automated installer checks passed (90 of 90, including the upgrade from 26.4.1 and the uninstall back to the original files). With the installed copy, one game with all 33 nations and a Large database (Arsenal, on holiday) ran from 12 July 2026 to 1 August 2027 without a crash. Promotions and relegations match the final tables and play-offs; Brazil's Série C could not be checked in full. No second season was played. The build just before it, which lacked only the Start Menu news and the change for Norway, Iceland and Liechtenstein, created and saved a new game with England only, without a crash: in that game Manchester City starts with £451 million, sportsmanship and temperament are no longer shifted by region, and Montenegro is in the Euro 2028 qualifying draw. Two things were not checked in the game: the limit of 200 different characters in the Start Menu news, and the effect of the change for the three nations. With an earlier game program, a saved game loaded and the three European cups showed their header colours. A build before that, which also lacked the fix for those colours, created a new game with Turkey only. An earlier build, which also lacked the fixes for clubs outside your leagues and for goalkeepers, created a new game with England only. With the fixed game program, a saved game loaded and the page of a club from a league that was not ticked opened. **Test builds before it:** an earlier game with all 33 nations also ran from 12 July 2026 to 1 August 2027 without a crash, and all 100 league tables we checked were correct. The competition faults found in that season were fixed afterwards, and the fixes were seen working in replays of parts of the season.
+
+**Not tested:** playing with this installer on Windows; a second season; loading a saved game with this installer; the day of an agreed transfer; the change to last season's places in a running game (it was checked with the results of a played season). Installer: `CM0304-Modern-26.5.0-Setup.exe`, 118,297,088 bytes, SHA-256 `B58B411447A72F54583DD00D1944BB5BAD10CC8EB4823406ED1462DC242ED3AF`.
+
 ## 26.4.1
 
 **Fixed**

@@ -1,12 +1,46 @@
 # Screenshots
 
-These screenshots were taken in the 2025/26 game (version 25.0.0, the database is unchanged in 25.0.1) at the start of a new game (13 July 2025); they show how the game looks. Screenshots of the 2026/27 game (26.x) will follow. The manager name has been hidden.
+## The 2026/27 game (26.5.0)
+
+Taken in the test build of 26.5.0. The side menu is cut off.
+
+![Lamine Yamal's profile with attributes and the Positions pitch](images/14-yamal-profile.jpg)
+
+Lamine Yamal: squad number, attributes and the Positions pitch.
+
+![Lamine Yamal's Information tab](images/15-yamal-information.jpg)
+
+Place of birth, two other nationalities, and languages with their level.
+
+![Lamine Yamal's career history](images/16-yamal-history.jpg)
+
+His career history.
+
+![Final Premier League table of the 2026/27 season](images/18-premier-league-final-table-2027.jpg)
+
+The Premier League at the end of the test season.
+
+![Pep Guardiola's profile](images/17-guardiola-profile.jpg)
+
+Pep Guardiola starts the game without a club.
+
+![Kazuyoshi Miura's Information tab at the age of 60](images/19-miura-aged-60.jpg)
+
+Kazuyoshi Miura, still under contract at 60 when the test season ended.
+
+![New game screen with all 33 nations ticked](images/13-new-game-33-nations.jpg)
+
+The new game screen with all 33 nations ticked.
+
+# The older 2025/26 game
+
+The screenshots below were taken in the 2025/26 game (version 25.0.0, the database is unchanged in 25.0.1) at the start of a new game (13 July 2025). The manager name has been hidden.
 
 ## League table
 
 ![English Premier Division table with the 2025/26 clubs](images/01-premier-league-table.jpg)
 
-The English Premier Division with 20 clubs, including the newly promoted sides. ("Holders" still shows the 2003/04 champions: club and competition histories are not updated yet, see [known issues](known-issues.md).)
+The English Premier Division with 20 clubs, including the newly promoted sides. ("Holders" shows the 2003/04 champions: histories were not updated in that version.)
 
 ## Squads
 
@@ -42,7 +76,6 @@ The Positions box of the player profile (25.1.2, taken in a game in November 202
 
 ## Still to come
 
-- [ ] New-game screen showing the selectable nations
 - [ ] A club info screen with stadium and finances
 - [ ] A Contributors screen
 - [ ] The installer's folder page and success page

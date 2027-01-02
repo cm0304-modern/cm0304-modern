@@ -34,7 +34,7 @@ These nations have real 2026/27 divisions and cups, current clubs, names, stadiu
 | Hungary | 12 | Division I B 16 |
 | Greece | 14 | Second division 16, third 20 |
 | Finland | 14 | Second division 14 |
-| Ukraine | 16 | Second division 15 |
+| Ukraine | 16 | Second division 18 |
 | Belgium | 18 | Second division 18 |
 | Russia | 16 | FNL 18 |
 | Israel | 14 | Liga Leumit 16 |
@@ -46,7 +46,7 @@ Domestic cups and play-offs follow the 2026/27 structure as far as the old game 
 
 ## Not selectable (12 nations)
 
-These nations are hidden on the new-game screen. Their clubs still exist in the world as foreign clubs, with rosters from the older Football Manager 26 data, so players can move to and from them. Kosovo is different: its ten top-division clubs are taken from Football Manager 27 data and take part in European football.
+These nations are hidden on the new-game screen. Their clubs still exist in the world as foreign clubs, with squads from Football Manager 27, so players can move to and from them. Kosovo's ten top-division clubs also take part in European football.
 
 - Kosovo
 - Australia
@@ -67,4 +67,4 @@ In 25.x (the 2025/26 game) 28 nations have the full treatment and 14 nations are
 
 ## Everything else
 
-Nations not listed above keep the game's original club structure and competitions. They are not part of the tested list.
+Nations not listed above have their clubs and squads from Football Manager 27 since 26.5.0. Their leagues cannot be selected and are not played.

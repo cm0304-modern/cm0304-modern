@@ -2,52 +2,66 @@
 
 A fan-made, unofficial update that brings Championship Manager 03/04 (version 4.1.5) into the 2026/27 football world.
 
-**Current version: 26.4.1** - [Download 26.4.1 from Releases](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v26.4.1) (the 2026/27 game). The 2025/26 game is still available: [25.1.2](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v25.1.2) is the newest 25.x release.
+**Current version: 26.5.0** - [Download 26.5.0 from Releases](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v26.5.0) (the 2026/27 game). The 2025/26 game is still available: [25.1.2](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v25.1.2) is the newest 25.x release.
 
 Pages: [FAQ](faq.md) | [Nations](nations.md) | [Known issues](known-issues.md) | [Update notice](update-notice.md) | [Changelog](changelog.md) | [Report a bug](report-a-bug.md) | [Screenshots](screenshots.md)
 
-## Install guide (26.4.1, the 2026/27 game)
+## Install guide (26.5.0, the 2026/27 game)
 
 **Before you start**
 
 - You need your own Championship Manager 03/04, **version 4.1.5** (updated with the official 4.1.5 patch, or a no-CD exe: any exe works), on Windows 10 or 11. The game folder must contain `cm0304.exe` and `data\db` with the four database files.
 - Close the game and the editor.
-- Have about 700 MB of free disk space.
+- Have about 700 MB of free disk space, plus room for your saves (in our test game with all nations, one save took 257 to 425 MB).
 
 **Steps**
 
-1. Download `CM0304-Modern-26.4.1-Setup.exe` from the [release page](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v26.4.1). You can check the download with PowerShell: `Get-FileHash .\CM0304-Modern-26.4.1-Setup.exe` and compare with the SHA-256 shown on the release.
+1. Download `CM0304-Modern-26.5.0-Setup.exe` from the [release page](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v26.5.0). You can check the download with PowerShell: `Get-FileHash .\CM0304-Modern-26.5.0-Setup.exe` and compare with the SHA-256 shown on the release.
 2. Run the installer and accept the administrator prompt. If Windows SmartScreen says "unknown publisher", that is because the installer is not code-signed.
 3. Choose the folder that contains `cm0304.exe`. Setup lists what it will change, backs up the originals to `backup_pre_v25`, installs and verifies every file.
-4. Start the game and begin a **new game** (the new national team managers and the other data changes of 26.0.5 appear only in a new game; if you upgrade from 26.0.4, see below). 26.x is the 2026/27 game: saves from 25.x or earlier versions, or from the original game, do not work with it (they stay in your folder).
+4. Start the game and begin a **new game**. 26.x is the 2026/27 game: saves made with 26.4.1 or earlier are not supported in 26.5.0, and saves from 25.x or from the original game do not work with it. They all stay in your folder.
 
 **The game starts in full screen.** 26.x keeps its settings under its own name ("Championship Manager 26/27"), so the options of your 25.x or original game do not carry over and the game starts in full screen. To play in a window, open **Preferences > Display Settings** and untick **Full Screen**, or start `cm0304.exe` with the switch `-windowed`.
 
 **The installer replaces `cm0304.exe`** with our modified executable (it carries the rule changes). Your own exe is backed up byte for byte. No CD is needed afterwards.
 
-**Upgrading from 26.0.0, 26.0.1 or 26.0.2:** run the new installer on the same game folder, then start a **new game** for the new data.
+**Upgrading from any other 26.x version:** run the new installer on the same game folder, then start a **new game**. The installer does not touch your saves, but saves made with 26.4.1 or earlier are not supported in 26.5.0. To finish an old game first, keep your version until you are done, or install 26.5.0 into a copy of your game folder.
 
-**Upgrading from 26.0.3:** run the new installer on the same game folder, then start a **new game** (a save of 26.0.3 does not get the new data of 26.0.4 and 26.0.5, and it shows wrong player careers with the corrected history files).
+**Upgrading from 25.x:** run the new installer on the same game folder and **start a new game**. Nothing of your 25.x saves is deleted. If you want to keep playing 25.x as well, install 26.5.0 into a copy of your game folder (the installer works on any folder that contains `cm0304.exe`).
 
-**Upgrading from 26.0.4:** run the new installer on the same game folder; it replaces `cm0304.exe`, the people and server database, the three player-history files and the community info screen. Saves made with 26.0.4 get the corrected player careers in place (tested on a game-start save); an existing 26.0.4 save keeps its old national team managers. The new national team managers and the other data changes appear only in a **new game**; starting one is recommended, not required.
-
-**Upgrading from 25.x:** run the new installer on the same game folder and **start a new game**. Nothing of your 25.x saves is deleted. If you want to keep playing 25.x as well, install 26.0.5 into a copy of your game folder (the installer works on any folder that contains `cm0304.exe`).
-
-**Going back to 25.x:** run `Uninstall CM 03-04 26.4.1.exe` from your game folder first (it restores your original files), then run the 25.x installer. Your 25.x saves are still in `user data\games`.
+**Going back to 25.x:** run `Uninstall CM 03-04 26.5.0.exe` from your game folder first (it restores your original files), then run the 25.x installer. Your 25.x saves are still in `user data\games`.
 
 If the installer refuses, it has not changed anything. It refuses only when the folder is clearly not a CM 03/04 folder, the game is running or files are not writable.
 
-**Uninstall:** run `Uninstall CM 03-04 26.4.1.exe` from your game folder. It restores your original files (your own exe included) from the backup and then removes the backup folder and itself.
+**Uninstall:** run `Uninstall CM 03-04 26.5.0.exe` from your game folder. It restores your original files (your own exe included) from the backup and then removes the backup folder and itself.
 
 ## Which version do I need? (version lines)
 
 CM 03/04 Modern has three version lines (25.x is discontinued), because the 2025/26 game and the 2026/27 game are different games:
 
-- **26.x - the 2026/27 game** (this page's install guide): the 2026/27 season from Football Manager 27 data for 33 nations. Download it from the [v26.4.1 release](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v26.4.1).
+- **26.x - the 2026/27 game** (this page's install guide): the 2026/27 season from Football Manager 27 data for 33 nations. Download it from the [v26.5.0 release](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v26.5.0).
 - **4.x - the original 2003/04 game with quality-of-life fixes**: the original database, plus a Simulate button, a Positions pitch that keeps its proportions, attribute colours, a faster 2D match engine and a speed-up runtime. Download it from the [v4.2.0 release](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v4.2.0). It is not marked as the GitHub "latest release".
 - **25.x - the 2025/26 game** (discontinued; newest 25.1.2): 2025/26 squads, clubs and competitions. Download it from the [v25.1.2 release](https://github.com/cm0304-modern/cm0304-modern/releases/tag/v25.1.2); all releases are on the [Releases page](https://github.com/cm0304-modern/cm0304-modern/releases). The GitHub latest release is the newest 26.x release.
 
 26.x needs a new game; 4.x plays saves of the original game. Saves do not cross lines. To play two lines, use separate copies of the game folder. They keep their settings separately. The update notice only tells you about newer versions of **your own line**: 25.x players hear about 25.x versions, 26.x players about 26.x versions, 4.x players about 4.x versions.
+
+## What's new in 26.5.0
+
+**The whole Football Manager 27 database. Start a new game.** 26.5.0 is a complete installer: it works on a CM 03/04 4.1.5 game directly and over any installed 26.x version. It replaces the whole database; saves made with 26.4.1 or earlier are not supported.
+
+- **Players and staff:** about 355,000 players (236,000 in 26.4.1) and about 155,000 staff and referees (97,000), at about 17,000 clubs.
+- **Fuller profiles:** place of birth, squad numbers, spoken languages with their level, and more than one other nationality where Football Manager 27 has them. Position ratings are exactly those of Football Manager 27.
+- **More history:** careers for about 320,000 players (200,000 in 26.4.1), and about 72,000 past-winner entries in about 3,700 competitions (17,000 in 590).
+- **Day one:** about 1,500 players start the game injured, about 9,000 are on loan, and 72 players with an agreed move are set to join their new club on the real day.
+- **Start Menu news.** The Start Menu ticker now shows news from the project: at each start the game downloads a small file (`ticker.json`) from the project's public GitHub page. Without a connection you see the welcome line as before. There is no switch to turn this off.
+- **Fixed:** creating a game with every nation ticked (Select All) crashed when we tried it in 26.4.1; it now works. In test builds of this version, creating a game with Romania unticked could crash; that is fixed. In a new game, rich clubs start with their Football Manager 27 money, give or take 10 %, rarely up to about 20 %; the game used to cut it (Manchester City had £23 million instead of about £470 million).
+- **Competitions:** relegation in Argentina now hits the bottom of the 30-club league, by the game's own rule (two down, two in a play-off; in real life two go down and there is no play-off). Last season's places in Italy's Serie C and Brazil's Série B, and the European places of Sweden's cup winner and of Spain's and France's clubs in the second season, are corrected. Clubs that had been in play-offs keep the place of the final league table as last season's place. Montenegro takes part in European qualifying (test builds of this version left it out). Players from Norway, Iceland and Liechtenstein count as EU players (test builds had them as non-EU). Senegal is the 2025 African champion.
+- **It is slower than 26.4.1, and you will notice.** With all 33 nations and a Large database our test machine needed about 17 minutes to create the game and about nine and a half hours for one season on holiday. Saves are bigger too. See [known issues](known-issues.md).
+- **What was tested:** the finished installer passed its automated checks. Under Wine, one game with all 33 nations and a Large database (Arsenal, on holiday) ran from 12 July 2026 to 1 August 2027 without a crash. Promotions and relegations match the final tables and play-offs; Brazil's Série C could not be checked in full. No second season was played. On real Windows, we checked that the Start Menu news downloads and scrolls. The [changelog](changelog.md) lists what was and was not tested.
+
+![Lamine Yamal's profile with attributes and the Positions pitch](images/14-yamal-profile.jpg)
+
+More pictures are on the [screenshots](screenshots.md) page.
 
 ## What's new in 26.4.1
 
@@ -220,7 +234,7 @@ The 25.x line is unchanged by 26.0.0. Its install guide, for the newest release 
 4. **Upgrading from 25.0.0-25.0.3:** run the new installer on the same game folder (two new data files are added: `data\db\club_coef.dat` and `data\db\ccs_extra.dat`). **Start a NEW game afterwards: saves made with 25.0.x do not load in 25.1.x.**
 5. **Uninstall:** run `Uninstall CM 03-04 25.1.2.exe` from your game folder.
 
-To go from 26.x back to 25.x, run `Uninstall CM 03-04 26.4.1.exe` first, then the 25.x installer.
+To go from 26.x back to 25.x, run `Uninstall CM 03-04 26.5.0.exe` first, then the 25.x installer.
 
 ## What's new in 25.1.2
 
